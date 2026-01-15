@@ -1,0 +1,20 @@
+﻿# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
+
+# OS/IDE
+.DS_Store
+.vscode/
+.idea/
+
+# Outputs
+*.bin
+*.keras
+*.h5
+*.jpeg
+*.jpg
+*.png
